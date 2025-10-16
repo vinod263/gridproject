@@ -249,3 +249,31 @@ html,body{
 
  }
 
+ @media (min-width: 320px) and (max-width: 1080px){
+
+   main{
+       grid-template-columns: 1fr 2fr 1fr;
+       grid-template-rows:1fr repeat(6, 200px);
+       grid-template-areas: "s1 s1 s1"
+                                     "s4 s4 s4"
+                                    "s3 s3 s3"
+                                    "s5 s5 s5"
+                                    "s6 s6 s6"
+                                   "s7 s8 s8";
+
+       section:nth-child(1){
+           button{
+               right: 20%;
+           }
+           input{
+                width: 50vw;
+           }
+       }
+       section:nth-child(2){
+           display: none;
+       }
+       section:nth-child(3){
+           border-radius: 10px;
+       }
+   }
+ }

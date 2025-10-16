@@ -153,4 +153,24 @@ main section:nth-child(8) {
   background-image: url(./img/watch.jpg);
   background-position: center;
   background-size: cover;
+}
+
+@media (min-width: 320px) and (max-width: 1080px) {
+  main {
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr repeat(6, 200px);
+    grid-template-areas: "s1 s1 s1" "s4 s4 s4" "s3 s3 s3" "s5 s5 s5" "s6 s6 s6" "s7 s8 s8";
+  }
+  main section:nth-child(1) button {
+    right: 20%;
+  }
+  main section:nth-child(1) input {
+    width: 50vw;
+  }
+  main section:nth-child(2) {
+    display: none;
+  }
+  main section:nth-child(3) {
+    border-radius: 10px;
+  }
 }/*# sourceMappingURL=style.css.map */
